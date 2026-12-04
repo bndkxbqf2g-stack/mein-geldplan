@@ -1,3 +1,10 @@
+# v0.99.75
+
+- §21-Durchschnittstage (5161/5162) werden aus passenden, lokal gespeicherten Abrechnungs-Rückrechnungen als individueller Bruttobetrag je Tag gelernt.
+- Neue Prognosen verwenden den Median belegter Tagesraten nur bei hinreichend konsistenten Beobachtungen; die Schätzung bleibt ausdrücklich prüfpflichtig und ohne Beleg unbeziffert.
+- Die Prognoseaufschlüsselung und Soll-Ist-Kontrolle zeigen den geschätzten §21-Bruttobetrag separat. Steuer-, Sozialversicherungs-, VBL- und Pfändungsparameter wurden nicht verändert.
+- Synthetische Tests prüfen Lernrate, fehlende Belege und unsichere Streuung. Keine echten Lohn- oder Zeitnachweisdaten in Tests oder Repository.
+
 # v0.99.74
 
 - Beim Import einer Bezügemitteilung wird ein sicher erkannter positiver Überweisungsbetrag automatisch als Lohn vorgemerkt.
